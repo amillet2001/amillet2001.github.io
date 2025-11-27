@@ -1,0 +1,260 @@
+{
+    "homepage": {
+        "hero_title": "Matatag na Edukasyon, Matatag na Kinabukasan.",
+        "hero_subtitle": "Through dedication and hard work",
+        "hero_image": "images\/homepage1.jpg",
+        "mission": "To provide quality and inclusive education that empowers students with knowledge, skills, and values necessary to thrive as responsible citizens and future leaders in a rapidly changing world.",
+        "vision": "To be a center of excellence in education, fostering innovation, integrity, and lifelong learning to build a globally competitive and compassionate community of learners.",
+        "core_values": [
+            "Integrity \u2013 Acting with honesty and responsibility at all times.",
+            "Excellence \u2013 Striving for the highest quality in learning and service.",
+            "Innovation \u2013 Encouraging creativity and adaptability.",
+            "Respect \u2013 Valuing diversity and promoting inclusivity.",
+            "Service \u2013 Committing to uplift the community and nation."
+        ],
+        "facts": {
+            "years_excellence": "15+",
+            "graduates": "5,000+",
+            "teachers": "100+",
+            "projects": "50+"
+        }
+    },
+    "about": {
+        "title": "WHO ARE WE?",
+        "hero_image": "images\/about.jpg",
+        "history": [
+            {
+                "year": "eMEEEE",
+                "description": "The school was established in 1950, starting with just 50 students and 5 teachers."
+            },
+            {
+                "year": "1975 - Expansion",
+                "description": "New classrooms and science labs were added to accommodate growing student numbers."
+            },
+            {
+                "year": "1990 - First Accreditation",
+                "description": "The school achieved its first national accreditation for academic excellence."
+            },
+            {
+                "year": "2005 - Technology Integration",
+                "description": "Computers and internet facilities were introduced to enhance learning experiences."
+            },
+            {
+                "year": "2020 - Modernization",
+                "description": "The school modernized its campus with eco-friendly buildings and smart classrooms."
+            }
+        ],
+        "org_chart": {
+            "principal": "images/orgpics/Slide30.PNG",
+            "principal_name": "Principal Name",
+            "principal_position": "School Principal",
+            "principal_description": "",
+            "head_teacher": "images/orgpics/Slide31.PNG",
+            "head_teacher_name": "Head Teacher Name",
+            "head_teacher_position": "Head Teacher",
+            "head_teacher_description": "",
+            "department_heads": [],
+            "master_teachers": [],
+            "jhs_faculty": [],
+            "shs_faculty": []
+        }
+    },
+    "programs": {
+        "title": "OUR ACADEMIC OFFERINGS",
+        "subtitle": "Providing diverse programs to shape lifelong learners and future leaders.",
+        "hero_image": "images\/programs.jpg",
+        "offerings": [
+            {
+                "name": "Junior High School",
+                "description": "Comprehensive foundational education from Grade 7 to Grade 10, equipping learners with essential skills in literacy, numeracy, science, and arts."
+            },
+            {
+                "name": "Senior High School - Academic Track",
+                "description": "ABM \u2013 Accountancy, Business, and Management<br>HUMSS \u2013 Humanities and Social Sciences<br>STEM \u2013 Science, Technology, Engineering, and Mathematics"
+            },
+            {
+                "name": "Senior High School - TVL Track",
+                "description": "Industrial Arts - Electrical Installation and Maintenance (IA-EIM)<br>Home Economics (HE)<br>Information and Communications Technology (ICT)"
+            },
+            {
+                "name": "Special Journalism Program",
+                "description": "Developing communication skills, critical thinking, and responsible journalism for the next generation of media practitioners."
+            },
+            {
+                "name": "Accelerated Learning System (ALS)",
+                "description": "An alternative education program for out-of-school youth and adults, enabling them to complete basic and secondary education flexibly."
+            }
+        ]
+    },
+    "news": {
+        "title": "NEWS AND EVENTS",
+        "subtitle": "Latest Updates from Our Facebook Page",
+        "hero_image": "images\/news.jpg",
+        "articles": [
+            {
+                "title": "3-Star WinS Recognition",
+                "content": "Padapada National High School has been recognized as the only 3-Star-rated school in Santa Ignacia under the Department of Education's Water, Sanitation, and Hygiene in Schools (WinS) Program.",
+                "date": "2023-10-15",
+                "image": "images\/achievement1.jpg"
+            },
+            {
+                "title": "Special Program in Journalism",
+                "content": "Aiming for the full implementation of one of the school's new special programs: SPJ (Special Program in Journalism), regional approval was finally achieved through final validation.",
+                "date": "2023-10-10",
+                "image": "images\/achievement2.jpg"
+            },
+            {
+                "title": "Finalist - Mega Secondary School Category",
+                "content": "Padapada National High School proudly stands tall as one of the 2025 Division Brigada Eskwela Best Implementing School Finalists \u2013 Mega Category!",
+                "date": "2023-10-05",
+                "image": "images\/achievement3.jpg"
+            }
+        ]
+    },
+    "contact": {
+        "title": "CONTACT US",
+        "hero_image": "images\/contact.jpg",
+        "school_name": "Padapada National High School",
+        "address": "Padapada, Santa Ignacia, Tarlac, Tarlac, Philippines",
+        "phone": "(045) 925 4749",
+        "email": "300978.padapadanhs@deped.gov.ph",
+        "website": "www.padapadanhs.edu.ph",
+        "maps_embed": "<iframe src=\"https:\/\/www.google.com\/maps\/embed?pb=!1m18!1m12!1m3!1d3859.136717784075!2d120.5076828!3d15.5598221!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3396b3f8f8e783bb%3A0xfedee900380add5f!2sPadapada%20National%20High%20School!5e0!3m2!1sen!2sph!4v1695912345678!5m2!1sen!2sph\" width=\"100%\" height=\"400\" style=\"border:0; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.3);\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"><\/iframe>"
+    },
+    "forms": {
+        "title": "DOWNLOAD OUR FORMS",
+        "hero_image": "images\/forms.jpg",
+        "documents": [
+            {
+                "name": "SF 1 \u2013 Register",
+                "description": "Daily attendance and enrollment record.",
+                "file": "forms\/sf1.pdf"
+            },
+            {
+                "name": "SF 2 \u2013 Daily Attendance",
+                "description": "Daily attendance of learners.",
+                "file": "forms\/sf2.pdf"
+            },
+            {
+                "name": "SF 3 \u2013 Books Issued and Returned",
+                "description": "Record of library books issued and returned.",
+                "file": "forms\/sf3.pdf"
+            },
+            {
+                "name": "SF 4 \u2013 Monthly Learner Movements and Attendance",
+                "description": "Monthly record of learner movements and attendance.",
+                "file": "forms\/sf4.pdf"
+            },
+            {
+                "name": "SF 5 \u2013 Report on Promotion and Learning Progress & Achievement",
+                "description": "Report on learners' promotion and academic progress.",
+                "file": "forms\/sf5.pdf"
+            },
+            {
+                "name": "SF 6 \u2013 Summarized Report on Promotion and Learning Progress & Achievement",
+                "description": "Summarized report on learners' academic progress.",
+                "file": "forms\/sf6.pdf"
+            },
+            {
+                "name": "SF 7 \u2013 School Personnel Assignment List and Basic Profile",
+                "description": "List of school personnel assignments and profiles.",
+                "file": "forms\/sf7.pdf"
+            },
+            {
+                "name": "SF 8 \u2013 School Form 8",
+                "description": "Additional school form related to learner information.",
+                "file": "forms\/sf8.pdf"
+            },
+            {
+                "name": "SF 9 \u2013 Report Card",
+                "description": "Official report card for learners.",
+                "file": "forms\/sf9.pdf"
+            },
+            {
+                "name": "SF 10 \u2013 Learner's Permanent Record",
+                "description": "Permanent record of learner's academic history.",
+                "file": "forms\/sf10.pdf"
+            }
+        ]
+    },
+    "portals": {
+        "title": "OUR PORTALS",
+        "hero_image": "images\/portals.jpg",
+        "faculty_url": "faculty-portal.html",
+        "faculty_desc": "Access faculty resources, schedules, and administrative tools.",
+        "student_url": "student-portal.html",
+        "student_desc": "Access grades, assignments, and school resources."
+    },
+    "media": {
+        "images": [
+            "images\/homepage1.jpg",
+            "images\/about.jpg",
+            "images\/programs.jpg",
+            "images\/news.jpg",
+            "images\/contact.jpg",
+            "images\/forms.jpg",
+            "images\/portals.jpg",
+            "images\/achievement1.jpg",
+            "images\/achievement2.jpg",
+            "images\/achievement3.jpg",
+            "images\/orgpics\/Slide30.PNG",
+            "images\/orgpics\/Slide31.PNG"
+        ]
+    },
+    "stats": {
+        "total_changes": 53
+    },
+    "activity": [
+        {
+            "page": "About Us",
+            "action": "Updated organizational chart and faculty",
+            "date": "Nov 26, 11:27 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated organizational chart and faculty",
+            "date": "Nov 26, 11:15 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated organizational chart and faculty",
+            "date": "Nov 26, 9:09 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated organizational chart and faculty",
+            "date": "Nov 26, 9:06 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated content and images",
+            "date": "Nov 26, 9:05 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated content and images",
+            "date": "Nov 26, 8:48 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated content and images",
+            "date": "Nov 26, 8:47 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated content and images",
+            "date": "Nov 26, 8:47 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated content and images",
+            "date": "Nov 26, 8:46 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated content and images",
+            "date": "Nov 26, 8:45 AM"
+        }
+    ]
+}
+

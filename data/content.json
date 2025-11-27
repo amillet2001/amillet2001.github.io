@@ -1,0 +1,501 @@
+{
+    "homepage": {
+        "hero_title": "Matatag na Edukasyon, Matatag na Kinabukasan.",
+        "hero_subtitle": "",
+        "hero_image": "images\/homepage\/1764209633_homepage1.jpg",
+        "mission": "To protect and promote the right of every Filipino to quality, equitable, culture-based, and complete basic education where: \r\nStudents learn in a child-friendly, gender-sensitive,\u202fsafe, and motivating environment; \r\nTeachers facilitate learning and constantly nurture\u202fevery learner; \r\nAdministrators and staff, as stewards of the\u202finstitution,\u202f ensure an enabling and supportive\u202fenvironment for effective learning to happen; and \r\nFamily, community, and other stakeholders are\u202factively engaged and share responsibility for\u202fdeveloping life-long learners. ",
+        "vision": "We dream of Filipinos Who passionately love their country And whose values and competencies Enable them to realize their full potential And contribute meaningfully to building the nation. As a learner-centered public institution, The Department of Education continuously improves itself to better serve its stakeholders. ",
+        "core_values": [
+            "Maka \u2013 Diyos",
+            "Maka \u2013 Tao",
+            "Makakalikasan",
+            "Makabansa"
+        ],
+        "facts": {
+            "years_excellence": "10+",
+            "graduates": "10000+",
+            "teachers": "100+",
+            "projects": "50+"
+        }
+    },
+    "about": {
+        "title": "Who Are We?",
+        "hero_image": "images\/about\/1764210122_about.jpg",
+        "history": [],
+        "org_chart": {
+            "principal": "images\/orgpics\/Slide30.PNG",
+            "principal_name": "",
+            "principal_position": "",
+            "principal_description": "",
+            "head_teacher": "images\/orgpics\/Slide31.PNG",
+            "head_teacher_name": "",
+            "head_teacher_position": "",
+            "head_teacher_description": "",
+            "jhs_teachers": [],
+            "shs_teachers": [],
+            "departments": [
+                {
+                    "name": "Junior High School",
+                    "head_name": "JHS Department Head",
+                    "head_position": "Department Head",
+                    "head_image": "images\/orgpics\/Slide1.PNG",
+                    "head_description": "",
+                    "teachers": [
+                        {
+                            "name": "asdasd",
+                            "position": "asdas",
+                            "description": "dasd",
+                            "image": "images\/teachers\/1764215369_0_Slide3.PNG",
+                            "status": "active"
+                        },
+                        {
+                            "name": "dasd",
+                            "position": "asdasd",
+                            "description": "",
+                            "image": "images\/teachers\/1764215369_1_Slide4.PNG",
+                            "status": "active"
+                        }
+                    ]
+                },
+                {
+                    "name": "Senior High School",
+                    "head_name": "asdasd",
+                    "head_position": "asdasd",
+                    "head_image": "images\/orgpics\/Slide2.PNG",
+                    "head_description": "",
+                    "teachers": [
+                        {
+                            "name": "asdasd",
+                            "position": "asdasd",
+                            "description": "",
+                            "image": "images\/teachers\/1764215392_0_Slide7.PNG",
+                            "status": "active"
+                        },
+                        {
+                            "name": "asdasd",
+                            "position": "asdasd",
+                            "description": "",
+                            "image": "images\/teachers\/1764215392_1_Slide21.PNG",
+                            "status": "active"
+                        }
+                    ]
+                }
+            ]
+        },
+        "departments": [
+            {
+                "name": "ADMINISTRATION",
+                "description": "",
+                "head": {
+                    "name": "",
+                    "position": "Department Head",
+                    "description": "",
+                    "image": "images\/departments\/1764212974_0_Slide30.PNG"
+                },
+                "teachers": []
+            }
+        ]
+    },
+    "programs": {
+        "title": "OUR ACADEMIC OFFERINGS",
+        "subtitle": "",
+        "hero_image": "images\/programs\/1764210058_programs.jpg",
+        "offerings": [
+            {
+                "name": "Junior High School",
+                "description": "Comprehensive foundational education from Grade 7 to Grade 10, equipping learners with essential skills in literacy, numeracy, science, and arts.asdasd",
+                "image": "images\/programs\/1764210058_0_student.jpg"
+            },
+            {
+                "name": "Senior High School - Academic Track",
+                "description": "ABM \u2013 Accountancy, Business, and Management<br>HUMSS \u2013 Humanities and Social Sciences<br>STEM \u2013 Science, Technology, Engineering, and Mathematicsasdasd",
+                "image": "images\/programs\/1764210058_1_IEM.png"
+            },
+            {
+                "name": "Senior High School - TVL Track",
+                "description": "Industrial Arts - Electrical Installation and Maintenance (IA-EIM)<br>Home Economics (HE)<br>Information and Communications Technology (ICT)asdasd",
+                "image": "images\/programs\/1764210058_2_STEM.png"
+            },
+            {
+                "name": "Special Journalism Program",
+                "description": "Developing communication skills, critical thinking, asdsadresponsible journalism for the next generation of media practitioners.",
+                "image": "images\/programs\/1764210058_3_STEM.png"
+            },
+            {
+                "name": "Accelerated Learning System (ALS)",
+                "description": "An alternative education program for out-of-school youth and adults, enabling them to complete basic and secondary education flexibly.asdsd",
+                "image": "images\/programs\/1764210058_4_STEM.png"
+            }
+        ]
+    },
+    "news": {
+        "title": "NEWS AND EVENTS",
+        "subtitle": "",
+        "hero_image": "images\/news\/1764215900_news.jpg",
+        "articles": [
+            {
+                "title": "3-Star WinS Recognition",
+                "content": "Padapada National High School has been recognized as the only 3-Star-rated school in Santa Ignacia under the Department of Education's Water, Sanitation, and Hygiene in Schools (WinS) Program. sdfdsfdsf",
+                "date": "2023-10-15",
+                "image": ""
+            },
+            {
+                "title": "Special Program in Journalism",
+                "content": "Aiming for the full implementation of one of the school's new special programs: SPJ (Special Program in Journalism), regional approval was finally achieved through final validation.",
+                "date": "2023-10-10",
+                "image": ""
+            },
+            {
+                "title": "Finalist - Mega Secondary School Category",
+                "content": "Padapada National High School proudly stands tall as one of the 2025 Division Brigada Eskwela Best Implementing School Finalists \u2013 Mega Category!",
+                "date": "2023-10-05",
+                "image": ""
+            }
+        ]
+    },
+    "contact": {
+        "title": "CONTACT US",
+        "hero_image": "images\/contact.jpg",
+        "school_name": "Padapada National High School",
+        "address": "Padapada, Santa Ignacia, Tarlac, Tarlac, Philippines",
+        "phone": "(045) 925 4749",
+        "email": "300978.padapadanhs@deped.gov.ph",
+        "website": "www.padapadanhs.edu.ph",
+        "maps_embed": "<iframe src=\"https:\/\/www.google.com\/maps\/embed?pb=!1m18!1m12!1m3!1d3859.136717784075!2d120.5076828!3d15.5598221!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3396b3f8f8e783bb%3A0xfedee900380add5f!2sPadapada%20National%20High%20School!5e0!3m2!1sen!2sph!4v1695912345678!5m2!1sen!2sph\" width=\"100%\" height=\"400\" style=\"border:0; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.3);\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"><\/iframe>"
+    },
+    "forms": {
+        "title": "DOWNLOAD OUR FORMS",
+        "hero_image": "images\/forms.jpg",
+        "documents": [
+            {
+                "name": "SF 1 \u2013 Register",
+                "description": "Daily attendance and enrollment record.",
+                "file": ""
+            },
+            {
+                "name": "SF 2 \u2013 Daily Attendance",
+                "description": "Daily attendance of learners.",
+                "file": ""
+            },
+            {
+                "name": "SF 3 \u2013 Books Issued and Returned",
+                "description": "Record of library books issued and returned.",
+                "file": ""
+            },
+            {
+                "name": "SF 4 \u2013 Monthly Learner Movements and Attendance",
+                "description": "Monthly record of learner movements and attendance.",
+                "file": ""
+            },
+            {
+                "name": "SF 5 \u2013 Report on Promotion and Learning Progress & Achievement",
+                "description": "Report on learners' promotion and academic progress.",
+                "file": ""
+            },
+            {
+                "name": "SF 6 \u2013 Summarized Report on Promotion and Learning Progress & Achievement",
+                "description": "Summarized report on learners' academic progress.",
+                "file": ""
+            },
+            {
+                "name": "SF 7 \u2013 School Personnel Assignment List and Basic Profile",
+                "description": "List of school personnel assignments and profiles.",
+                "file": ""
+            },
+            {
+                "name": "SF 8 \u2013 School Form 8",
+                "description": "Additional school form related to learner information.",
+                "file": ""
+            },
+            {
+                "name": "SF 9 \u2013 Report Card",
+                "description": "Official report card for learners.",
+                "file": ""
+            },
+            {
+                "name": "SF 10 \u2013 Learner's Permanent Record",
+                "description": "Permanent record of learner's academic history.",
+                "file": ""
+            }
+        ]
+    },
+    "portals": {
+        "title": "OUR PORTALS",
+        "hero_image": "images\/portals.jpg",
+        "faculty_url": "faculty-portal.html",
+        "faculty_desc": "Access faculty resources, schedules, and administrative tools.",
+        "student_url": "student-portal.html",
+        "student_desc": "Access grades, assignments, and school resources."
+    },
+    "media": {
+        "images": [
+            "images\/homepage1.jpg",
+            "images\/about.jpg",
+            "images\/programs.jpg",
+            "images\/news.jpg",
+            "images\/contact.jpg",
+            "images\/forms.jpg",
+            "images\/portals.jpg",
+            "images\/achievement1.jpg",
+            "images\/achievement2.jpg",
+            "images\/achievement3.jpg",
+            "images\/orgpics\/Slide30.PNG",
+            "images\/orgpics\/Slide31.PNG"
+        ]
+    },
+    "stats": {
+        "total_changes": 252
+    },
+    "activity": [
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 5:41 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 5:40 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 5:40 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 5:40 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 5:39 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 5:38 AM"
+        },
+        {
+            "page": "Forms",
+            "action": "Updated content and documents",
+            "date": "Nov 27, 5:36 AM"
+        },
+        {
+            "page": "Forms",
+            "action": "Updated content and documents",
+            "date": "Nov 27, 5:34 AM"
+        },
+        {
+            "page": "Forms",
+            "action": "Updated content and documents",
+            "date": "Nov 27, 5:15 AM"
+        },
+        {
+            "page": "Forms",
+            "action": "Updated content and documents",
+            "date": "Nov 27, 5:13 AM"
+        },
+        {
+            "page": "Contact",
+            "action": "Updated contact information",
+            "date": "Nov 27, 5:08 AM"
+        },
+        {
+            "page": "Contact",
+            "action": "Updated contact information",
+            "date": "Nov 27, 5:08 AM"
+        },
+        {
+            "page": "Contact",
+            "action": "Updated content and images",
+            "date": "Nov 27, 4:59 AM"
+        },
+        {
+            "page": "News & Events",
+            "action": "Updated content and images",
+            "date": "Nov 27, 4:59 AM"
+        },
+        {
+            "page": "News & Events",
+            "action": "Updated content and images",
+            "date": "Nov 27, 4:58 AM"
+        },
+        {
+            "page": "News & Events",
+            "action": "Updated content and images",
+            "date": "Nov 27, 4:56 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 4:49 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 4:49 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 4:48 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 4:45 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 4:44 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 4:40 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 4:40 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 4:39 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 4:39 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and departments",
+            "date": "Nov 27, 4:09 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and departments",
+            "date": "Nov 27, 4:08 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 3:56 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 3:56 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 3:49 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 3:49 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 3:45 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 3:45 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 3:36 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 3:35 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 3:35 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 3:26 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 3:23 AM"
+        },
+        {
+            "page": "About Us",
+            "action": "Updated timeline and organizational chart",
+            "date": "Nov 27, 3:22 AM"
+        },
+        {
+            "page": "Programs",
+            "action": "Updated content and images",
+            "date": "Nov 27, 3:20 AM"
+        },
+        {
+            "page": "Homepage",
+            "action": "Updated content and images",
+            "date": "Nov 27, 3:16 AM"
+        },
+        {
+            "page": "Homepage",
+            "action": "Updated content and images",
+            "date": "Nov 27, 3:15 AM"
+        },
+        {
+            "page": "Homepage",
+            "action": "Updated content and images",
+            "date": "Nov 27, 3:15 AM"
+        },
+        {
+            "page": "Homepage",
+            "action": "Updated content and images",
+            "date": "Nov 27, 3:14 AM"
+        },
+        {
+            "page": "Homepage",
+            "action": "Updated content and images",
+            "date": "Nov 27, 3:13 AM"
+        },
+        {
+            "page": "Programs",
+            "action": "Updated content and images",
+            "date": "Nov 27, 2:54 AM"
+        },
+        {
+            "page": "Programs",
+            "action": "Updated content and images",
+            "date": "Nov 27, 2:22 AM"
+        },
+        {
+            "page": "Programs",
+            "action": "Updated content and images",
+            "date": "Nov 27, 2:22 AM"
+        },
+        {
+            "page": "Homepage",
+            "action": "Updated content and images",
+            "date": "Nov 27, 2:09 AM"
+        },
+        {
+            "page": "News & Events",
+            "action": "Updated content and images",
+            "date": "Nov 27, 1:55 AM"
+        }
+    ]
+}
